@@ -49,9 +49,12 @@ async function copy(button) {
     document.execCommand('copy');
     box.remove();
   }
+  if (button.classList.contains('done')) return;
+  const name = button.getAttribute('aria-label');
   button.textContent = 'Copied';
+  button.setAttribute('aria-label', 'Copied');
   button.classList.add('done');
-  setTimeout(() => { button.textContent = 'Copy'; button.classList.remove('done'); }, 1500);
+  setTimeout(() => { button.textContent = 'Copy'; button.setAttribute('aria-label', name); button.classList.remove('done'); }, 1500);
 }
 
 field.addEventListener('input', draw);
