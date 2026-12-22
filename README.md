@@ -54,9 +54,9 @@ The list is in `docs/commands.js`, one command to a line: the team, what the com
 
 CTF Notes is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). What is added to the notes after a competition shows what a beginner needs, and what the book says about skills and experience is revised with it. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). What is added to the notes after a competition shows what beginners lack, and the book takes it up where it speaks of skills and experience. It adds:
 
-- One line that shows what each well known web flaw looks like (chapter 9, Application Security and Open Banking)
+- One line that shows what each well-known web flaw looks like (chapter 9, Application Security and Open Banking)
 - Attack commands beside the ones that find them in the logs, for a purple team session (chapter 20, Offensive Security and Assurance)
 - The commands a beginner starts with in a home lab or a first competition (chapter 21, People, Culture and Workforce)
 
@@ -70,13 +70,13 @@ The [About page](https://siteq8.github.io/ctf-notes/about/) shows where each of 
 
 <a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-&rlm;CTF Notes قائمة أوامر في أمن المعلومات لمن يشارك في مسابقات التقاط العلم أو يتدرب عليها، ومع كل أمر سطر يقول ما يفعله.
+&rlm;CTF Notes قائمة أوامر في أمن المعلومات لمن يشارك في مسابقات التقاط العلم أو يتدرب عليها، وبجانب كل أمر شرحه في سطر.
 
 أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-ما يضاف إلى القائمة بعد كل مسابقة يبين ما يحتاج إليه المبتدئ، وعليه يراجع ما يقوله الكتاب عن المهارات وبناء الخبرة.
+ما يضاف إلى القائمة بعد كل مسابقة يبين ما ينقص المبتدئ، فيذكره الكتاب في كلامه عن المهارات وبناء الخبرة.
 
 - مثال من سطر واحد على كل ثغرة مشهورة في تطبيقات الويب (الفصل 9، أمن التطبيقات والتطوير الآمن)
 - أوامر الهجوم وما يقابلها من أوامر الكشف في السجلات (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
