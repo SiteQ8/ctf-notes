@@ -1,85 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CTF Notes</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTF Notes: security commands by team</title>
+<meta name="description" content="Security commands for capture the flag competitions and authorised tests, each with one line on what it does, sorted by team.">
+<meta name="author" content="Ali AlEnezi">
+<link rel="canonical" href="https://siteq8.github.io/ctf-notes/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CTF Notes">
+<meta property="og:description" content="Security commands for capture the flag competitions, each with one line on what it does.">
+<meta property="og:url" content="https://siteq8.github.io/ctf-notes/">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="about/mark.svg">
+<meta property="og:image" content="https://siteq8.github.io/ctf-notes/about/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-            <div class="nav-header"> CTF Notes</div>
-            <div class="nav-info">
-                Security Testing Commands | 
-                <a href="https://github.com/SiteQ8">GitHub</a> | 
-                <a href="https://www.linkedin.com/in/alenizi/">LinkedIn</a> 
-            </div>
-            <div class="tabs-grid" id="nav"></div>
-        </div>
+<header class="bar">
+  <div class="wrap">
+    <a class="name" href="#top"><img src="about/mark.svg" width="40" height="40" alt=""><span>CTF Notes</span></a>
+    <nav class="links" aria-label="About the notes">
+      <a class="bar-link sq-l" href="about/"><span data-l="ar" lang="ar">عن الأداة</span><span data-l="en" lang="en">About</span></a>
+      <button type="button" class="bar-link sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
+      <a class="bar-link" href="https://github.com/SiteQ8/ctf-notes">GitHub</a>
     </nav>
-
-    <div class="container">
-        <header>
-            <h1>CTF Notes</h1>
-            <p>Commands for offensive, defensive, and hybrid security testing</p>
-            
-            <div class="team-legend">
-                <div class="legend">
-                    <div class="legend-box legend-red"></div>
-                    <span>RED Team</span>
-                </div>
-                <div class="legend">
-                    <div class="legend-box legend-blue"></div>
-                    <span>BLUE Team</span>
-                </div>
-                <div class="legend">
-                    <div class="legend-box legend-purple"></div>
-                    <span>PURPLE Team</span>
-                </div>
-            </div>
-            
-            <div class="stats">
-                <div class="stat">
-                    <strong>400+</strong>
-                    <span>Commands</span>
-                </div>
-                <div class="stat">
-                    <strong>11</strong>
-                    <span>Categories</span>
-                </div>
-            </div>
-        </header>
-
-        <div id="home" class="section active">
-            <h2>Security Testing Commands</h2>
-            <div class="info-box">
-                <p>Complete command reference for CTF competitions and authorized security testing</p>
-                <p>Al Enezi (@SiteQ8) | Site@hotmail.com</p>
-            </div>
-        </div>
-
-        <div id="osint" class="section"><h2>OSINT - Information Gathering</h2><div class="grid" id="grid-osint"></div></div>
-        <div id="windows_red" class="section"><h2>Windows RED - Offensive</h2><div class="grid" id="grid-windows_red"></div></div>
-        <div id="windows_blue" class="section"><h2>Windows BLUE - Defensive</h2><div class="grid" id="grid-windows_blue"></div></div>
-        <div id="windows_purple" class="section"><h2>Windows PURPLE - Hybrid</h2><div class="grid" id="grid-windows_purple"></div></div>
-        <div id="linux_red" class="section"><h2>Linux RED - Offensive</h2><div class="grid" id="grid-linux_red"></div></div>
-        <div id="linux_blue" class="section"><h2>Linux BLUE - Defensive</h2><div class="grid" id="grid-linux_blue"></div></div>
-        <div id="linux_purple" class="section"><h2>Linux PURPLE - Hybrid</h2><div class="grid" id="grid-linux_purple"></div></div>
-        <div id="network" class="section"><h2>Network Scanning</h2><div class="grid" id="grid-network"></div></div>
-        <div id="web" class="section"><h2>Web Testing</h2><div class="grid" id="grid-web"></div></div>
-        <div id="exploitation" class="section"><h2>Exploitation Tools</h2><div class="grid" id="grid-exploitation"></div></div>
-        <div id="defense" class="section"><h2>Defense & Monitoring</h2><div class="grid" id="grid-defense"></div></div>
+  </div>
+</header>
+<main id="top">
+  <div class="wrap intro">
+    <h1>Capture the flag commands, with what each one does</h1>
+    <p>Choose the teams you want to see, search, and copy the command you need. The words in capitals, such as IP and PORT, are for you to fill in.</p>
+    <form class="tools" role="search">
+      <label class="sr" for="find">Search the notes</label>
+      <input id="find" type="search" placeholder="Search: dig, sudo, 4624" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <fieldset class="flags">
+        <legend class="sr">Teams to show</legend>
+        <label data-team="blue"><input type="checkbox" value="blue" checked><span>Blue team</span></label>
+        <label data-team="red"><input type="checkbox" value="red" checked><span>Red team</span></label>
+        <label data-team="purple"><input type="checkbox" value="purple" checked><span>Purple team</span></label>
+      </fieldset>
+      <p id="count" role="status"></p>
+    </form>
+  </div>
+  <div class="wrap notes">
+    <nav id="index" aria-label="Subjects"></nav>
+    <div id="list"><noscript><p>The list is drawn by a script, so it needs JavaScript. The same commands and more are in COMMANDS.md on GitHub.</p></noscript></div>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>For learning, for competitions, and for systems you own or have written permission to test. The page runs nothing: it shows a command and copies it.</p>
+    <p>By <a href="https://3li.info">Ali AlEnezi</a>, also on <a href="https://www.linkedin.com/in/alenizi/">LinkedIn</a>. A longer list is in <a href="https://github.com/SiteQ8/ctf-notes/blob/main/COMMANDS.md">COMMANDS.md</a>.</p>
+  </div>
+</footer>
+<script src="commands.js"></script>
+<script src="app.js"></script>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">CTF Notes عمل مستقل لعلي العنزي ولا يمثل أي مسابقة أو جهة منظمة، وهو للتعلم وللمسابقات ولاختبار أنظمة تملكها أو لديك إذن مكتوب باختبارها، والصفحة لا تشغل أي أمر بل تعرضه لتنسخه.</span><span data-l="en" lang="en" dir="ltr">CTF Notes is independent work by Ali AlEnezi and does not represent any competition or organiser. It is for learning, for competitions, and for systems you own or have written permission to test. The page runs nothing: it shows a command and copies it.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+      <button type="button" class="sq-text" data-sq-lang><span data-l="ar" lang="ar" dir="rtl">English</span><span data-l="en" lang="en" dir="ltr">العربية</span></button>
     </div>
-
-    <div class="toast" id="toast"></div>
-
-    <footer>
-        <p>CTF Notes | Security Testing Commands</p>
-        <p><a href="https://github.com/SiteQ8">GitHub</a> | <a href="https://www.linkedin.com/in/alenizi/">LinkedIn</a></p>
-    </footer>
-
-    <script src="commands.js"></script>
-    <script src="app.js"></script>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#find" hidden><h2><span data-l="ar" lang="ar" dir="rtl">البحث</span><span data-l="en" lang="en" dir="ltr">Search</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسم أداة أو كلمة من الأمر، فتبقى أمامك الأسطر التي وردت فيها.</span><span data-l="en" lang="en" dir="ltr">Type a tool or a word from a command, and only the lines that hold it stay.</span></p></div>
+      <div class="sq-step" data-at=".flags" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الفرق</span><span data-l="en" lang="en" dir="ltr">The teams</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اضغط علم الفريق لتخفي أوامره أو تعيدها.</span><span data-l="en" lang="en" dir="ltr">Each flag is a team. Press it to put its commands away or bring them back.</span></p></div>
+      <div class="sq-step" data-at="#index" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الموضوعات</span><span data-l="en" lang="en" dir="ltr">The subjects</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اذهب منها إلى الموضوع مباشرة، والرقم أمامه عدد الأوامر الظاهرة فيه.</span><span data-l="en" lang="en" dir="ltr">Go straight to a subject. The number counts the commands that are showing.</span></p></div>
+      <div class="sq-step" data-at="#osint .team li" hidden><h2><span data-l="ar" lang="ar" dir="rtl">سطر من القائمة</span><span data-l="en" lang="en" dir="ltr">A line of the notes</span></h2><p><span data-l="ar" lang="ar" dir="rtl">في السطر ما يفعله الأمر ثم الأمر نفسه ثم زر ينسخه.</span><span data-l="en" lang="en" dir="ltr">What the command does, the command itself, and a button that copies it.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="ctf-notes-notice" defer></script>
+<!-- /guide -->
 </body>
 </html>

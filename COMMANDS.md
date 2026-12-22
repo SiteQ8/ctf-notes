@@ -1,26 +1,20 @@
-# Complete Commands Reference - AlEnezi CTF Notes
+# Command list
 
-**800+ Commands for Security Testing & CTF Competitions**
+More than 400 commands in short groups, with a note on what each group is for. The [page](https://siteq8.github.io/ctf-notes/) holds a shorter list with search. Names such as `example.com`, `TARGET` and `DOMAIN` are for you to replace.
 
----
+- [OSINT](#osint)
+- [Windows, red team](#windows-red-team)
+- [Windows, blue team](#windows-blue-team)
+- [Windows, purple team](#windows-purple-team)
+- [Linux, red team](#linux-red-team)
+- [Linux, blue team](#linux-blue-team)
+- [Linux, purple team](#linux-purple-team)
+- [Network](#network)
+- [Web applications](#web-applications)
+- [Exploitation](#exploitation)
+- [Defence](#defence)
 
-## Table of Contents
-
-1. [OSINT - Information Gathering](#osint)
-2. [Windows - RED Team (Offensive)](#windows-red)
-3. [Windows - BLUE Team (Defensive)](#windows-blue)
-4. [Windows - PURPLE Team (Hybrid)](#windows-purple)
-5. [Linux - RED Team (Offensive)](#linux-red)
-6. [Linux - BLUE Team (Defensive)](#linux-blue)
-7. [Linux - PURPLE Team (Hybrid)](#linux-purple)
-8. [Network Scanning & Reconnaissance](#network)
-9. [Web Application Testing](#web)
-10. [Exploitation & Post-Exploitation](#exploitation)
-11. [Defense & Security Monitoring](#defense)
-
----
-
-## <a name="osint"></a>OSINT - Information Gathering
+## OSINT
 
 ### Domain & DNS Reconnaissance
 
@@ -31,7 +25,7 @@ whois -h whois.arin.net 192.168.1.1
 ```
 Retrieve domain registration information including registrar, admin contact, technical contact, creation/expiry dates, and nameserver information.
 
-**DNS NSLOOKUP**
+**DNS lookups with nslookup**
 ```bash
 nslookup example.com
 nslookup -type=MX example.com
@@ -40,7 +34,7 @@ nslookup domain.com 8.8.8.8
 ```
 Perform DNS name resolution. Query specific record types (A, AAAA, CNAME, MX, NS, TXT).
 
-**DIG Advanced DNS Query**
+**DNS queries with dig**
 ```bash
 dig example.com
 dig example.com +short
@@ -49,7 +43,7 @@ dig example.com +noall +answer
 dig example.com +trace
 dig example.com +stats
 ```
-Advanced DNS query tool with flexible output formatting. Can trace DNS resolution path, show query statistics.
+Ask a DNS server directly, follow the answer down from the root servers, or show how long the query took.
 
 **Reverse DNS Lookup**
 ```bash
@@ -151,7 +145,7 @@ site:example.com @example.com
 site:example.com email:
 site:example.com contact:
 ```
-Discover employee email addresses and naming patterns for phishing campaigns.
+Find the addresses a company publishes and the pattern they follow.
 
 **Public Information**
 ```bash
@@ -215,9 +209,7 @@ curl 'https://api.bgpview.io/asn/12345'
 ```
 Find autonomous system information and network ranges.
 
----
-
-## <a name="windows-red"></a>Windows - RED Team (Offensive)
+## Windows, red team
 
 ### System Enumeration
 
@@ -235,7 +227,7 @@ systeminfo
 systeminfo /s TARGET /u DOMAIN\USER /p PASSWORD
 wmic computersystem get Name,Domain,Manufacturer
 ```
-Comprehensive system info including hardware, installed software, network configuration.
+Hardware, system version, updates and network configuration of the host.
 
 **Installed Patches**
 ```bash
@@ -561,9 +553,7 @@ Invoke-Kerberoast
 ```
 Request and crack service account credentials.
 
----
-
-## <a name="windows-blue"></a>Windows - BLUE Team (Defensive)
+## Windows, blue team
 
 ### System Monitoring
 
@@ -626,7 +616,7 @@ Review password policies and account lockout settings.
 auditpol /get /category:*
 auditpol /set /category:Object_Access /success:enable /failure:enable
 ```
-Configure comprehensive audit logging.
+Choose which events Windows records.
 
 ### Threat Detection
 
@@ -655,9 +645,7 @@ Get-NetTCPConnection -State Established | Where-Object {$_.RemotePort -ne 443,80
 ```
 Monitor for unexpected outbound connections.
 
----
-
-## <a name="windows-purple"></a>Windows - PURPLE Team (Hybrid)
+## Windows, purple team
 
 ### Attack Simulation & Validation
 
@@ -682,9 +670,7 @@ schtasks /create /tn TestTask /tr "cmd /c whoami" /sc onlogon
 ```
 Verify incident response procedures work correctly.
 
----
-
-## <a name="linux-red"></a>Linux - RED Team (Offensive)
+## Linux, red team
 
 ### System Enumeration
 
@@ -703,7 +689,7 @@ cat /proc/version
 hostnamectl
 dmidecode
 ```
-Comprehensive system information and hardware details.
+Distribution, kernel and hardware of the host.
 
 **CPU & Memory**
 ```bash
@@ -866,9 +852,7 @@ export HISTFILE=/dev/null
 ```
 Remove command history for OPSEC.
 
----
-
-## <a name="linux-blue"></a>Linux - BLUE Team (Defensive)
+## Linux, blue team
 
 ### System Monitoring
 
@@ -975,9 +959,7 @@ suricata -c /etc/suricata/suricata.yaml -i eth0
 ```
 Capture and analyze suspicious network traffic.
 
----
-
-## <a name="linux-purple"></a>Linux - PURPLE Team (Hybrid)
+## Linux, purple team
 
 ### Threat Hunting
 
@@ -1004,9 +986,7 @@ find / -mtime -1 -size +100M 2>/dev/null
 ```
 Identify data exfiltration attempts.
 
----
-
-## <a name="network"></a>Network Scanning & Reconnaissance
+## Network
 
 ### Host Discovery
 
@@ -1039,7 +1019,7 @@ Discover hosts via ARP on local network.
 nmap -A -sV -p- -T4 192.168.1.100
 nmap -A -sV -p- -T4 -O 192.168.1.100 -oX scan.xml
 ```
-Comprehensive port, service, and OS detection.
+Ports, services and operating system in one scan.
 
 **Nmap Service Detection**
 ```bash
@@ -1112,9 +1092,7 @@ tshark -r capture.pcap -T fields -e ip.src -e tcp.dstport
 ```
 Analyze captured packets.
 
----
-
-## <a name="web"></a>Web Application Testing
+## Web applications
 
 ### SQL Injection
 
@@ -1222,9 +1200,7 @@ $(whoami)
 ```
 Execute arbitrary OS commands.
 
----
-
-## <a name="exploitation"></a>Exploitation & Post-Exploitation
+## Exploitation
 
 ### Metasploit Framework
 
@@ -1288,9 +1264,7 @@ for pass in $(cat wordlist.txt); do ssh user@target -p $pass 2>/dev/null && echo
 ```
 Custom brute force script.
 
----
-
-## <a name="defense"></a>Defense & Security Monitoring
+## Defence
 
 ### Intrusion Detection Systems
 
@@ -1306,7 +1280,7 @@ Monitor network traffic for intrusion signatures.
 suricata -c /etc/suricata/suricata.yaml -i eth0
 suricata -r capture.pcap -c /etc/suricata/suricata.yaml
 ```
-Advanced network threat detection.
+Watch the traffic with Suricata rules.
 
 ### Host Security
 
@@ -1345,24 +1319,6 @@ netflow-analyzer
 ```
 Monitor network for anomalies and attacks.
 
----
+## Before you use them
 
-## Summary
-
-This comprehensive command reference contains **800+ commands** organized by:
-
-- **Team Type**: RED (Offensive), BLUE (Defensive), PURPLE (Hybrid)
-- **Category**: OSINT, Windows, Linux, Network, Web, Exploitation, Defense
-- **Scope**: CTF competitions, penetration testing, security research
-
-All commands are for **authorized security testing only** on systems you own or have explicit permission to test.
-
-For security issues: **Site@hotmail.com**
-
----
-
-**AlEnezi CTF Notes**
-Author: Al Enezi (@SiteQ8)
-Email: Site@hotmail.com
-GitHub: https://github.com/SiteQ8
-LinkedIn: https://www.linkedin.com/in/alenizi/
+The commands are for learning, for competitions, and for systems you own or have written permission to test.

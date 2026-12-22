@@ -1,124 +1,94 @@
-# AlEnezi CTF Notes - Complete Security Testing Suite
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="CTF Notes">
+  </picture>
+</p>
+<!-- /logo -->
 
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-![Commands](https://img.shields.io/badge/Commands-800+-blue)
-![Teams](https://img.shields.io/badge/Teams-RED%2FBLUE%2FPURPLE-red)
+# CTF Notes
 
-Complete collection of security commands for CTF competitions and hands-on penetration testing.
+Security commands for capture the flag competitions and authorised tests, sorted by subject and by team, with one line on what each command does.
 
-## Overview
+[![The page: a search box, a flag for each team and the list of commands](docs/about/shot-en.webp)](https://siteq8.github.io/ctf-notes/)
 
-- **800+ Security Commands** organized by category and team type
-- **Interactive Web GUI** with tab-based navigation
-- **RED/BLUE/PURPLE Team Operations** - Offensive, Defensive, and Hybrid
-- **Complete Documentation** for GitHub and reference
-- **Production Ready** - Deploy immediately
+## How to use it
 
-## Team Classifications
+Open [siteq8.github.io/ctf-notes](https://siteq8.github.io/ctf-notes/), or clone the repository and open `docs/index.html`. Press a flag to put a team away or bring it back, search for a tool or a word, and copy the command. Words in capitals, such as `IP` and `PORT`, are for you to fill in.
 
-- **RED Team (Offensive)** - Penetration testing and exploitation commands
-- **BLUE Team (Defensive)** - Security monitoring and defense commands
-- **PURPLE Team (Hybrid)** - Both offensive and defensive capabilities
+A longer list is in [COMMANDS.md](COMMANDS.md): more than 400 commands in short groups, each with a note.
 
-## Repository Structure
+## What the page holds
 
-```
-AlEnezi-CTF-Notes/
-├── README.md                    # Project overview
-├── COMMANDS.md                  # Full command reference
-├── GETTING-STARTED.md          # Quick start guide
-├── CTF-GUIDE.md                # CTF competition guide
-├── HANDS-ON.md                 # Practical exercises
-├── WINDOWS-GUIDE.md            # Windows exploitation
-├── LINUX-GUIDE.md              # Linux exploitation
-├── NETWORK-GUIDE.md            # Network operations
-├── WEB-TESTING.md              # Web application testing
-├── DEFENSE-GUIDE.md            # Security defense
-├── LICENSE.md                  # Legal notice
-└── docs/
-    ├── index.html             # Interactive web GUI
-    ├── app.js                 # JavaScript application
-    └── [GitHub Pages ready]
-```
+180 commands, counted by subject and team:
 
-## Quick Start
+| Subject | Blue | Red | Purple |
+|---|---|---|---|
+| OSINT | 18 | 7 | |
+| Windows | 20 | 20 | 5 |
+| Linux | 20 | 20 | 10 |
+| Network | 12 | 1 | 2 |
+| Web | 3 | 11 | 1 |
+| Exploitation | 3 | 12 | |
+| Defence | 15 | | |
 
-1. Extract ZIP file
-2. Open `docs/index.html` in web browser
-3. Click category tabs to browse
-4. Click "Copy" to copy commands
-5. Paste into terminal
+Blue commands show the state of a system and what it recorded. Red commands are what a tester runs. Purple ones are the checks both sides read together, such as failed logins and new processes.
 
-## Command Categories
+## Where to practise
 
-### Information Gathering (OSINT)
-- Domain reconnaissance
-- DNS enumeration
-- Personnel discovery
-- Social media search
+[OverTheWire](https://overthewire.org/) teaches the Linux command line through small games. [TryHackMe](https://tryhackme.com/) and [Hack The Box](https://www.hackthebox.com/) give you machines to test, and [PentesterLab](https://pentesterlab.com/) concentrates on web applications.
 
-### Windows Operations
-- **RED**: Persistence, escalation, exploitation
-- **BLUE**: Detection, forensics, hardening
-- **PURPLE**: Detection + exploitation
+## Before you use it
 
-### Linux Operations  
-- **RED**: Privilege escalation, persistence
-- **BLUE**: System hardening, auditing
-- **PURPLE**: Detection + exploitation
+The notes are for learning, for competitions, and for systems you own or have written permission to test. Testing a system without permission is a crime in Kuwait and across the Gulf, whatever the intention.
 
-### Network Operations
-- Host discovery
-- Port scanning
-- Network mapping
-- Protocol analysis
+## Adding a command
 
-### Web Application Testing
-- SQL injection
-- XSS attacks
-- File upload exploits
-- API testing
+The list is in `docs/commands.js`, one command to a line: the team, what the command does, the command itself. [CONTRIBUTING.md](CONTRIBUTING.md) has an example.
 
-### Exploitation Frameworks
-- Metasploit
-- Payload generation
-- Hash cracking
-- Brute force tools
+<!-- about -->
+## The author and the book
 
-### Defense & Security
-- IDS/IPS systems
-- SIEM tools
-- Firewall configuration
-- File integrity monitoring
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-## Documentation
+CTF Notes is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Each category includes:
-- Command syntax and options
-- Practical usage examples
-- Expected output
-- Defense countermeasures
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). What is added to the notes after a competition shows what a beginner needs, and what the book says about skills and experience is revised with it. It adds:
 
-## For CTF Competitions
+- One line that shows what each well known web flaw looks like (chapter 9, Application Security and Open Banking)
+- Attack commands beside the ones that find them in the logs, for a purple team session (chapter 20, Offensive Security and Assurance)
+- The commands a beginner starts with in a home lab or a first competition (chapter 21, People, Culture and Workforce)
 
-This suite includes everything needed for CTF competitions:
-- Reconnaissance commands
-- Exploitation techniques
-- Post-exploitation
-- Log cleaning & OPSEC
+The [About page](https://siteq8.github.io/ctf-notes/about/) shows where each of these lands in the book.
 
-## Author
+<br clear="both">
 
-**Al Enezi** (@SiteQ8)
-- GitHub: https://github.com/SiteQ8
-- LinkedIn: https://www.linkedin.com/in/alenizi/
-- Cybersecurity Professional
-- CTF Competitor
+<div dir="rtl">
 
-## Legal Notice
+## عن الأداة والكتاب
 
-For authorized security testing and educational purposes only.
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+
+CTF Notes قائمة أوامر في أمن المعلومات لمن يشارك في مسابقات التقاط العلم أو يتدرب عليها، ومع كل أمر سطر يقول ما يفعله.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+
+ما يضاف إلى القائمة بعد كل مسابقة يبين ما يحتاج إليه المبتدئ، وعليه يراجع ما يقوله الكتاب عن المهارات وبناء الخبرة.
+
+- مثال من سطر واحد على كل ثغرة مشهورة في تطبيقات الويب (الفصل 9، أمن التطبيقات والتطوير الآمن)
+- أوامر الهجوم وما يقابلها من أوامر الكشف في السجلات (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
+- الأوامر التي يبدأ بها من يبني مختبرا في بيته أو يدخل أول مسابقة (الفصل 19، المسيرة المهنية في أمن المعلومات)
+
+في [صفحة عن الأداة](https://siteq8.github.io/ctf-notes/about/ar/) موضع كل إضافة من فصول الكتاب.
+
+<br clear="both">
+
+</div>
+<!-- /about -->
 
 ## License
 
-See LICENSE.md for details.
+MIT, see [LICENSE](LICENSE). The fonts of the page are Alexandria and IBM Plex Mono, both under the SIL Open Font License.
