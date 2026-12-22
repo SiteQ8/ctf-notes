@@ -15,7 +15,7 @@ Security commands for capture the flag competitions and authorised tests, sorted
 
 ## How to use it
 
-Open [siteq8.github.io/ctf-notes](https://siteq8.github.io/ctf-notes/), or clone the repository and open `docs/index.html`. Press a flag to put a team away or bring it back, search for a tool or a word, and copy the command. Words in capitals, such as `IP` and `PORT`, are for you to fill in.
+Open [siteq8.github.io/ctf-notes](https://siteq8.github.io/ctf-notes/), or clone the repository and open `docs/index.html`. Press a flag to hide a team or show it again, search for a tool or a word, and copy the command. Words in capitals, such as `IP` and `PORT`, are for you to fill in.
 
 A longer list is in [COMMANDS.md](COMMANDS.md): more than 400 commands in short groups, each with a note.
 
@@ -89,6 +89,6 @@ The [About page](https://siteq8.github.io/ctf-notes/about/) shows where each of 
 </div>
 <!-- /about -->
 
-## License
+## Licence
 
 MIT, see [LICENSE](LICENSE). The fonts of the page are Alexandria and IBM Plex Mono, both under the SIL Open Font License.
