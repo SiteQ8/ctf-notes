@@ -1,82 +1,49 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
+<!-- head -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>About CTF Notes</title>
-<meta name="description" content="CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>CTF Notes | What do you type first</title>
+<meta name="description" content="Commands for competitions and what each one does.">
 <meta name="author" content="Ali AlEnezi">
 <link rel="canonical" href="https://siteq8.github.io/ctf-notes/about/">
-<link rel="alternate" hreflang="en" href="https://siteq8.github.io/ctf-notes/about/">
 <link rel="alternate" hreflang="ar" href="https://siteq8.github.io/ctf-notes/about/ar/">
+<link rel="alternate" hreflang="en" href="https://siteq8.github.io/ctf-notes/about/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="About CTF Notes">
-<meta property="og:description" content="CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does.">
+<meta property="og:title" content="CTF Notes | What do you type first">
+<meta property="og:description" content="Commands for competitions and what each one does.">
 <meta property="og:url" content="https://siteq8.github.io/ctf-notes/about/">
-<meta property="og:image" content="https://siteq8.github.io/ctf-notes/about/share.jpg">
+<meta property="og:image" content="https://siteq8.github.io/ctf-notes/about/share-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#dfe6eb">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<!-- /head -->
 </head>
-<body>
-<a class="skip" href="#main">Skip to the content</a>
-<header class="top">
-  <div class="wrap">
-    <a class="mark" href="../"><img src="mark.svg" width="44" height="44" alt=""><span>CTF Notes</span></a>
-    <div class="ends">
-      <a class="lang" href="ar/" lang="ar" hreflang="ar">العربية</a>
-      <a class="open" href="../">Open the tool</a>
-    </div>
-  </div>
-</header>
-<main id="main">
-  <section class="head">
-    <div class="wrap">
-      <div class="say">
-        <h1>About <span class="name">CTF Notes</span></h1>
-        <p class="lead">CTF Notes is a list of security commands for people who enter capture the flag competitions or train for them, with one line on what each command does.</p>
-        <p class="lead">Its information is used to update Ali AlEnezi’s textbook, Cybersecurity in the Gulf.</p>
-        <p class="actions"><a class="btn" href="https://cyberingulf.3li.info/">The book’s website</a> <a class="textlink" href="https://gulfcyber.3li.info/">His Arabic reference book</a></p>
-      </div>
-      <div class="stage">
-        <a class="screen" href="../" tabindex="-1" aria-hidden="true"><img src="shot-en.webp" width="1200" height="750" alt=""></a>
-        <a class="books" href="https://cyberingulf.3li.info/"><img src="books-en.webp" width="800" height="674" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
-      </div>
-    </div>
-  </section>
-  <section class="who" aria-labelledby="author">
-    <div class="wrap">
-      <div class="who-head">
-        <img class="who-face" src="author.webp" width="440" height="440" alt="Ali AlEnezi" loading="lazy">
-        <h2 id="author">Ali AlEnezi</h2>
-        <p>Senior security architect in Kuwait</p>
-        <p><a href="https://3li.info" rel="author" dir="ltr">3li.info</a></p>
-      </div>
-      <dl class="who-facts"><div><dt>Security architecture</dt><dd>Leads security architecture at one of the largest financial institutions in Kuwait.</dd></div><div><dt>Committees</dt><dd>Chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.</dd></div><div><dt>Board</dt><dd>A former board member of one of the largest information technology companies in Kuwait.</dd></div><div><dt>Education</dt><dd>Two master’s degrees from Kuwait University, in information technology and in library and information science.</dd></div><div><dt>Research</dt><dd><a href="https://www.researchgate.net/publication/384449388">Published papers on applying security controls in Kuwait.</a></dd></div><div><dt>Tools</dt><dd><a href="https://github.com/SiteQ8">Cybersecurity tools for the Arabian Gulf, with their code on GitHub.</a></dd></div></dl>
-    </div>
-  </section>
-  <section class="adds" aria-labelledby="adds">
-    <div class="wrap">
-      <div class="adds-head"><h2 id="adds">What the tool adds to the book</h2><p>What is added to the notes after a competition shows what beginners lack, and the book takes it up where it speaks of skills and experience.</p></div>
-      <div class="flow">
-      <p class="flow-h"><a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a></p>
-      <ul class="flow-adds"><li>One line that shows what each well-known web flaw looks like</li><li>Attack commands beside the ones that find them in the logs, for a purple team session</li><li>The commands a beginner starts with in a home lab or a first competition</li></ul>
-      <svg class="flow-lines" viewBox="0 0 100 23" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 3.83C48 3.83 52 8.5 100 8.5"/><path d="M0 11.50C48 11.50 52 19.5 100 19.5"/><path d="M0 19.17C48 19.17 52 20.5 100 20.5"/></svg>
-      <ol class="flow-toc n23"><li><span class="n">1</span> <span class="t">The Gulf as a Cyber Theatre</span></li><li><span class="n">2</span> <span class="t">Threat Actors and Landmark Incidents</span></li><li><span class="n">3</span> <span class="t">National Cybersecurity Governance</span></li><li><span class="n">4</span> <span class="t">Laws, Regulations, and Standards</span></li><li><span class="n">5</span> <span class="t">Principles of Security Engineering and Risk</span></li><li><span class="n">6</span> <span class="t">Identity, Access and National Digital Identity</span></li><li><span class="n">7</span> <span class="t">Cryptography and Trust Infrastructure</span></li><li><span class="n">8</span> <span class="t">Network and Cloud Security, Residency and Sovereignty</span></li><li class="on"><span class="n">9</span> <span class="t">Application Security and Open Banking</span><ul class="own"><li>One line that shows what each well-known web flaw looks like</li></ul></li><li><span class="n">10</span> <span class="t">Data Protection and Privacy Engineering</span></li><li><span class="n">11</span> <span class="t">Security Architecture in Practice</span></li><li><span class="n">12</span> <span class="t">Zero Trust Architecture</span></li><li><span class="n">13</span> <span class="t">Post Quantum Migration</span></li><li><span class="n">14</span> <span class="t">Critical Infrastructure and Operational Technology</span></li><li><span class="n">15</span> <span class="t">Telecommunications and Digital Infrastructure</span></li><li><span class="n">16</span> <span class="t">Healthcare Security</span></li><li><span class="n">17</span> <span class="t">Financial Services Security</span></li><li><span class="n">18</span> <span class="t">Government, Smart Cities and Digital Services</span></li><li><span class="n">19</span> <span class="t">Security Operations, Threat Intelligence and Incident Response</span></li><li class="on"><span class="n">20</span> <span class="t">Offensive Security and Assurance</span><ul class="own"><li>Attack commands beside the ones that find them in the logs, for a purple team session</li></ul></li><li class="on"><span class="n">21</span> <span class="t">People, Culture and Workforce</span><ul class="own"><li>The commands a beginner starts with in a home lab or a first competition</li></ul></li><li><span class="n">22</span> <span class="t">Emerging Technologies</span></li><li><span class="n">23</span> <span class="t">Cyber Resilience and National Strategy</span></li></ol>
-    </div>
-    </div>
-  </section>
+<body class="f-session">
+<a class="skip" href="#challenge">Skip to the challenge</a>
+<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/"><span class="by">Tools by&nbsp;</span>Ali AlEnezi</a><nav><a class="code" href="https://github.com/SiteQ8/ctf-notes">Code</a><a href="ar/" lang="ar" hreflang="ar">العربية</a><a class="go" href="../">Open the list</a></nav></div></header>
+<main>
+<div class="hero wrap"><h1 dir="ltr">CTF Notes</h1><p class="ask">You are a guest on this machine and may not read the flag. What do you type first?</p>
+<div class="at"><figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1600" height="1120" loop muted playsinline preload="metadata" aria-label="Ten seconds of CTF Notes: a command is searched for, copied and run on a small machine, and at the end the machine shows its flag"></video><button type="button" hidden></button><figcaption>A command is looked up in the list, copied and run on a small machine that I made for this page, until the flag comes up.</figcaption></figure>
+<div class="side"><p>180 commands for capture the flag competitions, and one line on what each of them does.</p><a class="btn" href="../">Open the list</a><ul class="subj"><li><a href="../#osint"><b>OSINT</b><span>25</span><i aria-hidden="true"><u class="blue x9d44bd"></u><u class="red xa0b4f6"></u></i></a></li><li><a href="../#windows"><b>Windows</b><span>45</span><i aria-hidden="true"><u class="blue x66291a"></u><u class="red x66291a"></u><u class="purple xf6380a"></u></i></a></li><li><a href="../#linux"><b>Linux</b><span>50</span><i aria-hidden="true"><u class="blue x66291a"></u><u class="red x66291a"></u><u class="purple xc87ad4"></u></i></a></li><li><a href="../#network"><b>Network</b><span>15</span><i aria-hidden="true"><u class="blue x3fbef9"></u><u class="red x354992"></u><u class="purple x0361ac"></u></i></a></li><li><a href="../#web"><b>Web</b><span>15</span><i aria-hidden="true"><u class="blue x991ddc"></u><u class="red xbe88b9"></u><u class="purple x354992"></u></i></a></li><li><a href="../#exploitation"><b>Exploitation</b><span>15</span><i aria-hidden="true"><u class="blue x991ddc"></u><u class="red x3fbef9"></u></i></a></li><li><a href="../#defense"><b>Defence</b><span>15</span><i aria-hidden="true"><u class="blue x866c6b"></u></i></a></li></ul><ul class="k"><li class="blue">Blue team</li><li class="red">Red team</li><li class="purple">Purple team</li></ul></div></div></div>
+<section class="s wrap" id="challenge"><h2>A small challenge, solved with three of the notes</h2><p>The whole session as the machine printed it. The line beside it joins what a command found to the place where it is used.</p><div class="way"><div class="step"><div class="say"><h3>Permission denied</h3><p>The machine is called harbour, and on it you are guest. The flag is there, and it is not for you.</p></div><div class="out" lang="en"><p class="c"><s>guest $</s>cat /flag.txt</p><p class="f">cat: /flag.txt: Permission denied</p></div></div><div class="step"><div class="say"><span class="who red">Red team</span><h3>What sudo allows</h3><p>The red team attacks, and its first question on any machine is what it is allowed to do. The answer here is odd: a guest may read the failed logins as root.</p></div><div class="out" lang="en"><p class="c"><s>guest $</s>sudo -l</p><p>Matching Defaults entries for guest on harbour:
+    env_reset
+
+User guest may run the following commands on harbour:</p><p class="f">    (root) NOPASSWD: /usr/bin/<mark>grep Failed /var/log/auth.log</mark><i class="b a1 from" aria-hidden="true"></i></p></div></div><div class="step"><div class="say"><span class="who purple">Purple team</span><h3>Failed logins</h3><p>Purple notes are the ones that attack and defence read together. Three names were refused here, and the third is not a name. Somebody typed a password where the name goes, and the log kept it.</p><i class="b a1 thru" aria-hidden="true"></i></div><div class="out" lang="en"><p class="c"><s>guest $</s><mark>sudo grep</mark> &quot;Failed&quot; /var/log/auth.log<i class="b a1 to" aria-hidden="true"></i></p><p>Dec 21 02:14:07 harbour sshd[811]: Failed password for root from 198.51.100.23 port 40110 ssh2
+Dec 21 02:14:12 harbour sshd[813]: Failed password for invalid user admin from 198.51.100.23 port 40118 ssh2</p><p class="f">Dec 21 05:52:31 harbour sshd[902]: Failed password for invalid user <mark>Tide-turns-at-4</mark> from 192.0.2.15 port 50122 ssh2<i class="b b1 from" aria-hidden="true"></i></p></div></div><div class="step"><div class="say"><span class="who blue">Blue team</span><h3>User accounts</h3><p>Whose is it? The blue team defends, and this is how it sees who has an account. Besides root and you, only keeper can log in.</p><i class="b b1 thru" aria-hidden="true"></i></div><div class="out" lang="en"><p class="c"><s>guest $</s>cat /etc/passwd<i class="b b1 thru" aria-hidden="true"></i></p><p>root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+syslog:x:102:102::/nonexistent:/usr/sbin/nologin
+sshd:x:109:65534::/run/sshd:/usr/sbin/nologin
+guest:x:1000:1000::/home/guest:/bin/bash<i class="b b1 thru" aria-hidden="true"></i></p><p class="f"><mark>keeper</mark>:x:1001:1001::/home/keeper:/bin/bash<i class="b b1 thru" aria-hidden="true"></i><i class="b c1 from" aria-hidden="true"></i></p></div></div><div class="step"><div class="say"><h3>The flag</h3><p>The name and the password together open the file. If the log is yours, look in it for names that do not look like names. Whoever typed them should change a password today.</p><i class="b b1 thru" aria-hidden="true"></i><i class="b c1 thru" aria-hidden="true"></i></div><div class="out" lang="en"><p class="c"><s>guest $</s>su <mark>keeper</mark> -c &#x27;cat /flag.txt&#x27;<i class="b c1 to" aria-hidden="true"></i><i class="b b1 thru" aria-hidden="true"></i></p><p><mark>Password:</mark><i class="b b1 to" aria-hidden="true"></i></p><p class="f flag">flag{typed_on_<wbr>the_wrong_line}</p></div></div></div></section>
+<section class="s wrap two"><div class="side"><h2>Type one word</h2><p>This is what stays of the list when you type <code dir="ltr">login</code> into the search. The word may stand in the note or in the command itself.</p><p>Untick a team to hide its commands, then copy the one you need.</p></div>
+<div class="res"><p class="q"><code dir="ltr">login</code><span>7 of 180 commands</span></p><ul lang="en"><li class="red"><span><mark>Login</mark> pages in Google</span><code>site:example.com inurl:<mark>login</mark></code></li><li class="blue"><span>Watch the <mark>login</mark> log</span><code>tail -f /var/log/auth.log</code></li><li class="blue"><span>Latest failed <mark>login</mark>s</span><code>grep &quot;Failed&quot; /var/log/auth.log | tail</code></li><li class="blue"><span>Past <mark>login</mark>s</span><code>last</code></li><li class="purple"><span>Failed <mark>login</mark>s</span><code>grep &quot;Failed&quot; /var/log/auth.log</code></li><li class="purple"><span>Watch SSH <mark>login</mark>s</span><code>tail -f /var/log/auth.log | grep sshd</code></li><li class="red"><span>Guess a web <mark>login</mark> with Hydra</span><code>hydra -l admin -P wordlist.txt http-post-form target</code></li></ul></div></section>
+<div class="s wrap halves"><section><h2>What it does not do</h2><ul class="limits"><li>It runs nothing. It shows a command and copies it.</li><li>One line says what a command does. When you need it is something only the challenges teach.</li><li>Type its commands only in a competition, or on a system you own or have written permission to test.</li></ul></section><section><h2>After the competition</h2><p>Add the command you missed. The list is one file with a line for each command: the team, what it does, the command itself.</p><p class="ends"><a href="https://github.com/SiteQ8/ctf-notes/blob/main/CONTRIBUTING.md">How to add one</a><a href="https://github.com/SiteQ8/ctf-notes/blob/main/COMMANDS.md">The longer list, with more than 400 commands</a></p></section></div>
+<section class="s wrap"><h2>In my textbook</h2><p>Chapter 9 of my textbook, <a href="https://cyberingulf.3li.info/">Cybersecurity in the Gulf</a>, shows each well-known web flaw in one line. Chapter 20 sets a command of the attack beside the one that finds it in the log. Chapter 21 has the commands for a first competition.</p></section>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <div><h2>Disclaimer</h2><p>CTF Notes is independent work by Ali AlEnezi and does not represent any competition or organiser. It is for learning, for competitions, and for systems you own or have written permission to test. The page runs nothing: it shows a command and copies it.</p></div>
-    <ul>
-      <li><a href="../">Home</a></li>
-      <li><a href="https://github.com/SiteQ8/ctf-notes">Code on GitHub</a></li>
-      <li><a href="https://github.3li.info">All the tools</a></li>
-    </ul>
-  </div>
-</footer>
+<footer class="foot"><div class="wrap"><div><p>CTF Notes is the work of <a href="https://3li.info">Ali AlEnezi</a>, a senior security architect in Kuwait. It is independent work and does not represent any competition.</p></div><ul><li><a href="https://github.com/SiteQ8/ctf-notes">Code on GitHub</a></li><li><a href="https://github.3li.info/">My other tools</a></li></ul></div></footer>
 </body>
 </html>

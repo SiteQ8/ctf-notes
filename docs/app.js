@@ -4,7 +4,7 @@ const list = document.getElementById('list');
 const index = document.getElementById('index');
 const field = document.getElementById('find');
 const count = document.getElementById('count');
-const flags = [...document.querySelectorAll('.flags input')];
+const teams = [...document.querySelectorAll('.teams input')];
 const total = NOTES.reduce((n, s) => n + s.list.length, 0);
 
 const escape = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -30,12 +30,12 @@ function team(name, rows, q) {
 
 function draw() {
   const q = field.value.trim().toLowerCase();
-  const shown = flags.filter((f) => f.checked).map((f) => f.value);
+  const shown = teams.filter((f) => f.checked).map((f) => f.value);
   const found = NOTES.map((s) => ({ ...s, list: s.list.filter(([t, what, cmd]) => shown.includes(t) && `${what} ${cmd}`.toLowerCase().includes(q)) }));
   const n = found.reduce((a, s) => a + s.list.length, 0);
   index.innerHTML = `<ul>${found.map((s) => `<li><a href="#${s.id}"${s.list.length ? '' : ' class="away"'}>${s.name} <span>${s.list.length}</span></a></li>`).join('')}</ul>`;
   list.innerHTML = found.filter((s) => s.list.length).map((s) => `<section class="subject" id="${s.id}"><h2>${s.name}</h2><p>${s.about}</p>${Object.keys(TEAMS).map((t) => team(t, s.list.filter((r) => r[0] === t), q)).join('')}</section>`).join('')
-    || `<p class="none">${shown.length ? 'No command holds these words. Try one word, such as dig, sudo or 4624.' : 'No team is chosen. Choose a flag above to see its commands.'}</p>`;
+    || `<p class="none">${shown.length ? 'No command holds these words. Try one word, such as dig, sudo or 4624.' : 'No team is chosen. Tick one above to see its commands.'}</p>`;
   count.textContent = n === total ? `${total} commands` : `${n} of ${total} commands`;
 }
 
@@ -58,7 +58,7 @@ async function copy(button) {
 }
 
 field.addEventListener('input', draw);
-flags.forEach((f) => f.addEventListener('change', draw));
+teams.forEach((f) => f.addEventListener('change', draw));
 document.querySelector('.tools').addEventListener('submit', (e) => e.preventDefault());
 list.addEventListener('click', (e) => { const b = e.target.closest('.copy'); if (b) copy(b); });
 draw();

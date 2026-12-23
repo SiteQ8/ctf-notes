@@ -13,16 +13,16 @@
 <meta property="og:url" content="https://siteq8.github.io/ctf-notes/">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/svg+xml" href="about/mark.svg">
-<meta property="og:image" content="https://siteq8.github.io/ctf-notes/about/share.jpg">
+<meta property="og:image" content="https://siteq8.github.io/ctf-notes/about/share-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
 <header class="bar">
   <div class="wrap">
-    <a class="name" href="#top"><img src="about/mark.svg" width="40" height="40" alt=""><span>CTF Notes</span></a>
+    <a class="name" href="#top"><img src="about/mark.svg" width="36" height="36" alt=""><span>CTF Notes</span></a>
     <nav class="links" aria-label="About the notes">
-      <a class="bar-link sq-l" href="about/"><span data-l="ar" lang="ar">عن الأداة</span><span data-l="en" lang="en">About</span></a>
+      <a class="bar-link sq-l" href="about/"><span data-l="ar" lang="ar">كيف يعمل</span><span data-l="en" lang="en">How it works</span></a>
       <button type="button" class="bar-link sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
       <a class="bar-link" href="https://github.com/SiteQ8/ctf-notes">GitHub</a>
     </nav>
@@ -31,11 +31,11 @@
 <main id="top">
   <div class="wrap intro">
     <h1>Capture the flag commands, with what each one does</h1>
-    <p>Choose the teams you want to see, search, and copy the command you need. The words in capitals, such as IP and PORT, are for you to fill in.</p>
+    <p>Words in capitals, such as IP and PORT, are for you to fill in.</p>
     <form class="tools" role="search">
       <label class="sr" for="find">Search the notes</label>
       <input id="find" type="search" placeholder="Search: dig, sudo, 4624" autocomplete="off" autocapitalize="off" spellcheck="false">
-      <fieldset class="flags">
+      <fieldset class="teams">
         <legend class="sr">Teams to show</legend>
         <label data-team="blue"><input type="checkbox" value="blue" checked><span>Blue team</span></label>
         <label data-team="red"><input type="checkbox" value="red" checked><span>Red team</span></label>
@@ -76,7 +76,7 @@
     <p class="sq-n"></p>
     <div aria-live="polite">
       <div class="sq-step" data-at="#find" hidden><h2><span data-l="ar" lang="ar" dir="rtl">البحث</span><span data-l="en" lang="en" dir="ltr">Search</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اكتب اسم أداة أو كلمة من الأمر، فتبقى أمامك الأسطر التي وردت فيها.</span><span data-l="en" lang="en" dir="ltr">Type a tool or a word from a command, and only the lines that hold it stay.</span></p></div>
-      <div class="sq-step" data-at=".flags" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الفرق</span><span data-l="en" lang="en" dir="ltr">The teams</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اضغط علم الفريق لتخفي أوامره أو تعيدها.</span><span data-l="en" lang="en" dir="ltr">Each flag is a team. Press it to hide its commands or show them again.</span></p></div>
+      <div class="sq-step" data-at=".teams" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الفرق</span><span data-l="en" lang="en" dir="ltr">The teams</span></h2><p><span data-l="ar" lang="ar" dir="rtl">أزل العلامة عن فريق لتخفي أوامره، وأعدها ليعود.</span><span data-l="en" lang="en" dir="ltr">Untick a team to hide its commands, and tick it to bring them back.</span></p></div>
       <div class="sq-step" data-at="#index" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الموضوعات</span><span data-l="en" lang="en" dir="ltr">The subjects</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اذهب منها إلى الموضوع مباشرة، والرقم أمامه عدد الأوامر الظاهرة فيه.</span><span data-l="en" lang="en" dir="ltr">Go straight to a subject. The number counts the commands that are showing.</span></p></div>
       <div class="sq-step" data-at="#osint .team li" hidden><h2><span data-l="ar" lang="ar" dir="rtl">سطر من القائمة</span><span data-l="en" lang="en" dir="ltr">A line of the notes</span></h2><p><span data-l="ar" lang="ar" dir="rtl">في السطر ما يفعله الأمر ثم الأمر نفسه ثم زر ينسخه.</span><span data-l="en" lang="en" dir="ltr">What the command does, the command itself, and a button that copies it.</span></p></div>
     </div>
